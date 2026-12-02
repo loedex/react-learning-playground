@@ -24,6 +24,30 @@ Every folder is a self-contained step in the learning path. Each one builds on t
 
 ---
 
+## Learning Roadmap
+
+| # | Module | Focus |
+|:-:|--------|-------|
+| 01 | [`01-jsx-basics`](./01-jsx-basics) | JSX syntax and expressions |
+| 02 | [`02-components`](./02-components) | Building and composing components |
+| 03 | [`03-props-project`](./03-props-project) | Passing data with props |
+| 04 | [`04-props-project`](./04-props-project) | Props practice and reusable UI |
+| 05 | [`05-tailwind-css`](./05-tailwind-css) | Styling with Tailwind CSS |
+| 06 | [`06-working-with-functions`](./06-working-with-functions) | Handlers and functions in components |
+| 07 | [`07-hook-usestate`](./07-hook-usestate) | State with `useState` |
+| 08 | [`08-usestate-project`](./08-usestate-project) | Project applying `useState` |
+| 09 | [`09-form-handling`](./09-form-handling) | Controlled inputs and forms |
+| 10 | [`10-lifting-state-up`](./10-lifting-state-up) | Sharing state between components |
+| 11 | [`11-useEfffect-1`](./11-useEfffect-1) | Side effects with `useEffect` |
+| 12 | [`12-live-user-directory`](./12-live-user-directory) | Live user directory project |
+| 13 | [`13-weather-watchlist-project`](./13-weather-watchlist-project) | Weather watchlist app |
+| 14 | [`14-github-profile-explorer-project`](./14-github-profile-explorer-project) | GitHub profile explorer |
+| 15 | [`15-useref`](./15-useref) | DOM access with `useRef` |
+| 16 | [`16-quick-notes-project`](./16-quick-notes-project) | Quick notes app |
+| 17 | [`17-custom-hooks-counter`](./17-custom-hooks-counter) | Reusable custom hooks |
+
+---
+
 ## Tech Stack
 
 | Technology | Purpose |
