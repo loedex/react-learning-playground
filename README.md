@@ -48,6 +48,52 @@ Every folder is a self-contained step in the learning path. Each one builds on t
 
 ---
 
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) v18 or higher
+- npm (included with Node.js)
+- Git
+
+### Installation
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/loedex/react-learning-playground.git
+
+# 2. Move into the repository
+cd react-learning-playground
+
+# 3. Enter any module you want to explore
+cd 07-hook-usestate
+
+# 4. Install dependencies
+npm install
+
+# 5. Start the development server
+npm run dev
+```
+
+> Each folder is an independent project. Check the `package.json` inside a module for its exact scripts.
+
+---
+
+## Project Structure
+
+```text
+react-learning-playground/
+├── 01-jsx-basics/
+├── 02-components/
+├── 03-props-project/
+├── ...
+├── 16-quick-notes-project/
+├── 17-custom-hooks-counter/
+└── .gitignore
+```
+
+---
+
 ## Tech Stack
 
 | Technology | Purpose |
