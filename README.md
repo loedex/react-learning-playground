@@ -94,6 +94,34 @@ react-learning-playground/
 
 ---
 
+## Featured Projects
+
+| Project | Description | Key Concepts |
+|---------|-------------|--------------|
+| **Weather Watchlist** | Track weather for your favorite cities | `useEffect`, API calls, state |
+| **GitHub Profile Explorer** | Search and view GitHub profiles | Data fetching, conditional rendering |
+| **Live User Directory** | Browse and filter a live list of users | Lists, keys, search |
+| **Quick Notes** | Create and manage notes | Forms, state, `useRef` |
+| **Custom Hooks Counter** | Counter built with a reusable hook | Custom hooks |
+
+---
+
+## Concepts Covered
+
+- JSX and expressions
+- Components and composition
+- Props and data flow
+- Tailwind CSS styling
+- Event handling and functions
+- State with `useState`
+- Controlled forms
+- Lifting state up
+- Side effects and data fetching with `useEffect`
+- DOM references with `useRef`
+- Custom hooks
+
+---
+
 ## Tech Stack
 
 | Technology | Purpose |
