@@ -14,6 +14,20 @@
 
 ---
 
+## Table of Contents
+
+- [About](#about)
+- [Tech Stack](#tech-stack)
+- [Learning Roadmap](#learning-roadmap)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [Featured Projects](#featured-projects)
+- [Concepts Covered](#concepts-covered)
+- [What's Next](#whats-next)
+- [Author](#author)
+
+---
+
 ## About
 
 **React Learning Playground** is a structured repository containing hands-on React.js practice exercises, mini-projects, and core concepts.
@@ -130,6 +144,24 @@ react-learning-playground/
 | **JavaScript (ES6+)** | Core language |
 | **Tailwind CSS** | Utility-first styling |
 | **Git and GitHub** | Version control and project hosting |
+
+---
+
+## What's Next
+
+- [ ] `useContext` and global state
+- [ ] `useReducer`
+- [ ] React Router
+- [ ] Performance optimization with `useMemo` and `useCallback`
+- [ ] A larger, full-featured project
+
+---
+
+## Author
+
+**loedex**
+
+[![GitHub](https://img.shields.io/badge/GitHub-loedex-181717?style=for-the-badge&logo=github)](https://github.com/loedex)
 
 ---
 
